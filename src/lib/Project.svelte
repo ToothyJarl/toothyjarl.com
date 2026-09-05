@@ -1,8 +1,8 @@
 <script>
-	let { href, date, title, description } = $props();
+	let { href = '', date, title, description } = $props();
 </script>
 
-{#if href}
+{#if href != ''}
 	<a
 		{href}
 		target="_blank"
