@@ -13,6 +13,17 @@
 	<h1 class="mb-3 font-display text-4xl font-semibold sm:text-5xl">Projects</h1>
 	<p class="mb-14 max-w-md text-lg text-muted">Curated list of stuff I've built.</p>
 	<section class="mb-14">
+		<p class="mb-4 font-mono text-xs tracking-widest text-accent">GAMES</p>
+		<div class="border-t border-line">
+			<Project
+				href="https://www.forbes.com/sites/erikkain/2024/08/16/gamers-review-bomb-modern-warfare-remastered-on-steam-as-activision-kills-the-highly-anticipated-h2m-call-of-duty-mod/"
+				date="May 2023 — Aug 2024"
+				title="H2M-MOD"
+				description="A mod for Call of Duty remastering the original Modern Warfare 2 Multiplayer. Worked with a team of developers. Shut down by Activision."
+			/>
+		</div>
+	</section>
+	<section class="mb-14">
 		<p class="mb-4 font-mono text-xs tracking-widest text-accent">WEBSITES</p>
 		<div class="border-t border-line">
 			<Project

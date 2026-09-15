@@ -32,9 +32,11 @@
 			<div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
 				<span class="font-mono text-[10px] text-muted/60">web</span>
 				<span class="font-mono text-xs text-ink">TypeScript</span>
+				<span class="font-mono text-xs text-ink">JavaScript</span>
 				<span class="font-mono text-xs text-ink">React</span>
 				<span class="font-mono text-xs text-ink">Svelte</span>
 				<span class="font-mono text-xs text-ink">Next.js</span>
+				<span class="font-mono text-xs text-ink">Tailwind</span>
 			</div>
 			<div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
 				<span class="font-mono text-[10px] text-muted/60">systems</span>
@@ -43,11 +45,15 @@
 			<div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
 				<span class="font-mono text-[10px] text-muted/60">scripting</span>
 				<span class="font-mono text-xs text-ink">Lua</span>
-				<span class="font-mono text-xs text-ink">GSC</span>
 			</div>
 			<div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
 				<span class="font-mono text-[10px] text-muted/60">reversing</span>
 				<span class="font-mono text-xs text-ink">IDA</span>
+			</div>
+			<div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+				<span class="font-mono text-[10px] text-muted/60">ides</span>
+				<span class="font-mono text-xs text-ink">Zed</span>
+				<span class="font-mono text-xs text-ink">JetBrains Rider</span>
 			</div>
 		</div>
 
