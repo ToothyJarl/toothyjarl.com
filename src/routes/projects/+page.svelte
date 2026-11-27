@@ -55,6 +55,11 @@
 		<p class="mb-4 font-mono text-xs tracking-widest text-accent">TOOLS</p>
 		<div class="border-t border-line">
 			<Project
+				date="Oct 2026"
+				title="AMC Shifts"
+				description="Internal app for AMC employees with schedules, pay estimates, and shift reminders."
+			/>
+			<Project
 				href="https://minga.toothyjarl.com"
 				date="Aug 2026"
 				title="Minga for Apple Wallet"
