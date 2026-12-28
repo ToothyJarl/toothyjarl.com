@@ -26,8 +26,8 @@
 	</div>
 	<p>
 		A remaster of Modern Warfare 2's multiplayer, made as a mod for Modern Warfare Remastered. I
-		founded it with <a href="https://www.youtube.com/@WatchfulWolf">Watchful Wolf</a>. It made
-		Remastered the top seller on Steam, then
+		founded it with <a href="https://www.youtube.com/@WatchfulWolf">Watchful Wolf</a>. The hype
+		sent the game to the top of Steam's best sellers, then
 		<a
 			href="https://www.forbes.com/sites/erikkain/2024/08/16/gamers-review-bomb-modern-warfare-remastered-on-steam-as-activision-kills-the-highly-anticipated-h2m-call-of-duty-mod/"
 			>Activision shut the mod down</a
