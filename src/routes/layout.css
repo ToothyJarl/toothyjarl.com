@@ -1,22 +1,83 @@
 @import 'tailwindcss';
 
 @theme {
-	--color-paper: #edeae2;
-	--color-ink: #2b2822;
-	--color-accent: #3454d1;
-	--color-muted: #7a7568;
-	--color-line: #dad5c8;
+	--color-paper: #fff;
+	--color-ink: #1a1a1a;
+	--color-muted: #6b6b6b;
+	--color-line: #dedede;
+	--color-tile: #ececec;
 
-	--font-display: 'Bricolage Grotesque', sans-serif;
-	--font-body: 'Hanken Grotesk', sans-serif;
-	--font-mono: 'Space Mono', monospace;
+	--font-serif: 'Libre Caslon Text', Georgia, serif;
+	--font-sans: 'Inter', Helvetica, Arial, sans-serif;
+}
+
+:root {
+	color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--color-paper: #131313;
+		--color-ink: #ebebeb;
+		--color-muted: #979797;
+		--color-line: #303030;
+		--color-tile: #212121;
+	}
 }
 
 body {
 	background: var(--color-paper);
+	color: var(--color-ink);
+	font: 0.9375rem/1.55 var(--font-sans);
+	-webkit-font-smoothing: antialiased;
+	overflow-x: clip;
 }
 
 :focus-visible {
-	outline: 2px solid var(--color-accent);
-	outline-offset: 3px;
+	outline: 2px solid currentColor;
+	outline-offset: 4px;
+}
+
+@layer base {
+	h1,
+	h2,
+	p {
+		font-family: var(--font-serif);
+	}
+
+	h1 {
+		margin-bottom: 1.5rem;
+		font-size: clamp(1.875rem, 4.6vw, 2.5rem);
+		line-height: 1.2;
+		letter-spacing: -0.025em;
+		text-wrap: balance;
+	}
+
+	h2 {
+		margin: 3.5rem 0 1rem;
+		font-size: 1.5rem;
+		line-height: 1.25;
+		letter-spacing: -0.02em;
+	}
+
+	p {
+		margin-bottom: 1.2em;
+		font-size: 1.0625rem;
+		line-height: 1.75;
+	}
+
+	a {
+		text-decoration: underline 1px var(--color-muted);
+		text-underline-offset: 0.2em;
+	}
+
+	a:hover {
+		text-decoration-color: currentColor;
+	}
+}
+
+.note {
+	margin: 0;
+	font: inherit;
+	color: var(--color-muted);
 }
