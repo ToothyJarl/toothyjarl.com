@@ -1,5 +1,6 @@
 <script lang="ts">
 	import './layout.css';
+	import Links from '$lib/Links.svelte';
 
 	let { children } = $props();
 </script>
@@ -33,11 +34,7 @@
 		<p class="note">
 			TypeScript, Svelte, React, Next.js, Tailwind, C++, Rust, Lua, LUI, GSC, IDA
 		</p>
-		<div>
-			<a href="mailto:aidan@toothyjarl.com">aidan@toothyjarl.com</a>
-			<a href="https://github.com/ToothyJarl">GitHub</a>
-			<a href="https://instagram.com/aidanhgill">Instagram</a>
-		</div>
+		<Links />
 	</footer>
 </main>
 
@@ -54,14 +51,7 @@
 		border-top: 1px solid var(--color-line);
 	}
 
-	footer div {
-		display: flex;
-		flex-wrap: wrap;
-		gap: 0.125rem 1.25rem;
-		margin-top: 0.5rem;
-	}
-
-	footer a {
-		padding-block: 0.375rem;
+	footer p {
+		margin-bottom: 0.5rem;
 	}
 </style>

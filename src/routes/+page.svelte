@@ -1,4 +1,5 @@
 <script>
+	import Links from '$lib/Links.svelte';
 	import More from '$lib/More.svelte';
 </script>
 
@@ -11,7 +12,7 @@
 	height="1560"
 	alt="Aidan on the beach at sunset"
 />
-<p>As a kid I spent more time trying to break games than actually playing them.</p>
+<Links />
 
 <section>
 	<img
@@ -119,7 +120,7 @@
 	}
 
 	.photo {
-		margin-bottom: 2.5rem;
+		margin-bottom: 1rem;
 		aspect-ratio: 3 / 2;
 		object-fit: cover;
 		object-position: 50% 92%;
