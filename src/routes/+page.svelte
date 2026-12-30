@@ -67,7 +67,7 @@
 	</div>
 	<p>
 		A simpler way for AMC employees to check their schedule and pay. 1,200+ employees at 200+
-		theatres across the world use it.
+		theatres across the US use it.
 	</p>
 	<p>
 		I work at AMC, and the scheduling software was really dated and confusing. I got tired of
