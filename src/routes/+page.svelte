@@ -66,7 +66,7 @@
 		<span class="note">2026</span>
 	</div>
 	<p>
-		A simpler way for AMC employees to check their schedule and pay. 700+ employees at 200+
+		A simpler way for AMC employees to check their schedule and pay. 1,200+ employees at 200+
 		theatres across the world use it.
 	</p>
 	<p>
